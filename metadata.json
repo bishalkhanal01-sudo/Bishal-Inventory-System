@@ -1,0 +1,5 @@
+{
+  "name": "Inventory Management System",
+  "description": "A comprehensive, audit-ready inventory management system for organizations, featuring GRN, issuance, distribution tracking, and donor compliance.",
+  "requestFramePermissions": []
+}
